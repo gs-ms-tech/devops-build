@@ -3,7 +3,7 @@ set -e
 
 BRANCH=${1:-dev}   # default to dev
 IMAGE_NAME="webapp"
-DOCKER_USER=${DOCKER_USER:-aarushisuba}
+DOCKER_USER=${DOCKER_USER:-georgestephenms}
 
 DEV_IMAGE="$DOCKER_USER/dev:$BRANCH"
 PROD_IMAGE="$DOCKER_USER/prod:$BRANCH"

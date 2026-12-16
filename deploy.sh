@@ -4,7 +4,7 @@ set -e
 BRANCH=${1:-dev}
 TAG=${2:-latest}
 
-DOCKER_USER="aarushisuba"
+DOCKER_USER="georgestephenms"
 
 if [ "$BRANCH" == "dev" ]; then
     IMAGE="$DOCKER_USER/dev:$TAG"

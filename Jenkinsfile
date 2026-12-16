@@ -6,8 +6,8 @@ pipeline {
     }
 
     environment {
-        DEV_REGISTRY = "aarushisuba/dev"
-        PROD_REGISTRY = "aarushisuba/prod"
+        DEV_REGISTRY = "gs-ms-tech/dev"
+        PROD_REGISTRY = "gs-ms-tech/prod"
         IMAGE_NAME = "webapp"
         IMAGE_TAG = "latest"
     }
@@ -16,7 +16,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/subbasri17/devops-build.git',
+                git url: 'https://github.com/gs-ms-tech/devops-build/tree/dev',
                 branch: "${params.BRANCH_NAME}"
             }
         }
