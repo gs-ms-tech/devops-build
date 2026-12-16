@@ -16,7 +16,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/gs-ms-tech/devops-build/tree/dev',
+                git url: 'https://github.com/gs-ms-tech/devops-build',
                 branch: "${params.BRANCH_NAME}"
             }
         }
